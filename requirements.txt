@@ -1,0 +1,5 @@
+shiny
+psycopg2-binary
+pillow
+pyproj
+reportlab
