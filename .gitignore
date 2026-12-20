@@ -1,0 +1,13 @@
+# Kredensial
+.env
+
+# Berkas Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Berkas sementara
+*.log
+.DS_Store
+Thumbs.db
